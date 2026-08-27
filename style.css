@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #475569;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #F8FAFC;
+
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    background-color: #FFFFFF;
+    width: 500px;
+    border-radius: 10px;
+
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+header div {
+    position: relative;
+    width: 70%;
+    margin: auto;
+}
+
+#search-icon {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+header input {
+    padding: 3px;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid;
+}
+
+#adicionar-produto {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#adicionar-produto input,
+select,
+button {
+    padding: 2px;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid;
+}
+
+#adicionar-produto h3 {
+    margin-bottom: 5px;
+}
+
+#lista-categoria {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#lista-categoria button {
+    margin-top: 10px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+
+#edicao {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+#edicao input {
+    transform: scale(2.0);
+    margin-left: 7px;
+
+}
+
+#resumo,
+#compras {
+    display: none;
+    margin-top: 20px;
+
+}
+
+.item {
+    margin-bottom: 15px;
+}
+
+#editar {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.comprado h3 {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.comprado button {
+    background-color: gray;
+    cursor: not-allowed;
+    opacity: 0.6;
+
+}
+
+button {
+    cursor: pointer;
+}
+

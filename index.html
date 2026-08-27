@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerenciador de compras</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Gerenciador de compras</h1>
+
+        <div>
+          <i
+            id="search-icon"
+            class="fa-solid fa-magnifying-glass search-icon"
+          ></i>
+          <input
+            type="text"
+            name="pesquisar"
+            id="pesquisar"
+            placeholder="Pesquisar itens"
+          />
+        </div>
+      </header>
+
+      <section id="adicionar-produto">
+        <div>
+          <h3>Nome do item:</h3>
+          <input type="text" name="nome" placeholder="Nome do item" />
+        </div>
+
+        <div>
+          <h3>Quantidade:</h3>
+          <input type="text" name="quantidade" placeholder="Quantidade" />
+        </div>
+
+        <div>
+          <h3>Preço:</h3>
+          <input type="number" name="preço" placeholder="Preço" />
+        </div>
+
+        <div id="lista-categoria">
+          <h3>Categoria:</h3>
+          <select name="categoria" id="categoria">
+            <option value="Laticínios">Laticínios</option>
+            <option value="Carnes">Carnes</option>
+            <option value="Bebidas">Bebidas</option>
+            <option value="Limpeza">Limpeza</option>
+            <option value="Hortifruti">Hortifruti</option>
+            <option value="Padaria">Padaria</option>
+            <option value="Outros">Outros</option>
+          </select>
+          <button id="adicionar">Adicionar item</button>
+        </div>
+      </section>
+
+      <section id="compras">
+        <h2>Lista de compras</h2>
+        <div id="itens"></div>
+      </section>
+
+      <section id="resumo"></section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
